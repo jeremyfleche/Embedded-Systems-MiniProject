@@ -1,0 +1,46 @@
+# ---------- general
+*.log
+*.jou
+*.str
+.Xil/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+graphify-out/
+build_logs/
+*.zip
+# course material (do not republish the subject)
+MiniProject.pdf
+
+# ---------- Vivado (keep: .xpr, .srcs, scripts, reports, gesture_*.xsa)
+vivado_part/*.cache/
+vivado_part/*.gen/
+vivado_part/*.hw/
+vivado_part/*.ip_user_files/
+vivado_part/*.runs/
+vivado_part/*.sim/
+vivado_part/NA/
+vivado_part/extracted/
+vivado_part/drivers/
+vivado_part/ps7_init*
+vivado_part/*.bit
+vivado_part/*.mmi
+vivado_part/design_3_wrapper.xsa
+vivado_part/data_capture_wrapper.xsa
+vivado_part/reports/*_copy_of_*.tcl
+
+# ---------- Vitis (keep: gesture_app sources, iir_filter src/tb, old app sources)
+vitis_part/gesture_ws/
+vitis_part/gesture_app/build_src/
+vitis_part/_ide/
+vitis_part/.rigel_lopper/
+vitis_part/*_platform/
+vitis_part/**/build/
+vitis_part/**/export/
+vitis_part/**/_ide/
+vitis_part/**/.cache/
+vitis_part/iir_filter/iir_filter/
+vitis_part/**/compile_commands.json
+
+# ---------- Vitis HLS (keep: sources, testbench, tb_data, weights header)
+hls/*/*_hls/

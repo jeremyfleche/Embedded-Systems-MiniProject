@@ -1,0 +1,233 @@
+{
+ "filter": "raw",
+ "theta": 0.2,
+ "best_epoch": 75,
+ "val_loss": 0.37876570224761963,
+ "n_params": 5317,
+ "n_train": 150,
+ "n_val": 150,
+ "time_steps": 312,
+ "train_time_s": 79.2,
+ "val": {
+  "accuracy": 0.8866666666666667,
+  "macro_f1": 0.8867184354328443,
+  "per_class": {
+   "circle": {
+    "precision": 0.967741935483871,
+    "recall": 1.0,
+    "support": 30
+   },
+   "square": {
+    "precision": 0.7419354838709677,
+    "recall": 0.7666666666666667,
+    "support": 30
+   },
+   "triangle": {
+    "precision": 0.8,
+    "recall": 0.8,
+    "support": 30
+   },
+   "stroke": {
+    "precision": 0.967741935483871,
+    "recall": 1.0,
+    "support": 30
+   },
+   "idle": {
+    "precision": 0.9629629629629629,
+    "recall": 0.8666666666666667,
+    "support": 30
+   }
+  },
+  "confusion": [
+   [
+    30,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    23,
+    6,
+    0,
+    1
+   ],
+   [
+    0,
+    6,
+    24,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    30,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    1,
+    26
+   ]
+  ],
+  "spikes_per_sample": [
+   593.0466918945312,
+   1930.2532958984375,
+   2504.913330078125
+  ],
+  "synops_per_sample": 174015.765625
+ },
+ "test": {
+  "accuracy": 0.77,
+  "macro_f1": 0.7046257359125315,
+  "per_class": {
+   "circle": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "support": 20
+   },
+   "square": {
+    "precision": 0.47368421052631576,
+    "recall": 0.9,
+    "support": 20
+   },
+   "triangle": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": 20
+   },
+   "stroke": {
+    "precision": 0.9523809523809523,
+    "recall": 1.0,
+    "support": 20
+   },
+   "idle": {
+    "precision": 0.9047619047619048,
+    "recall": 0.95,
+    "support": 20
+   }
+  },
+  "confusion": [
+   [
+    20,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    18,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    20,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    20,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    19
+   ]
+  ],
+  "spikes_per_sample": [
+   771.72998046875,
+   2242.159912109375,
+   2953.969970703125
+  ],
+  "synops_per_sample": 207658.796875
+ },
+ "free": {
+  "accuracy": 0.25,
+  "macro_f1": 0.28761904761904766,
+  "per_class": {
+   "circle": {
+    "precision": 1.0,
+    "recall": 0.2,
+    "support": 5
+   },
+   "square": {
+    "precision": 0.2,
+    "recall": 0.2,
+    "support": 5
+   },
+   "triangle": {
+    "precision": 1.0,
+    "recall": 0.2,
+    "support": 5
+   },
+   "stroke": {
+    "precision": 1.0,
+    "recall": 0.4,
+    "support": 5
+   },
+   "idle": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": 0
+   }
+  },
+  "confusion": [
+   [
+    1,
+    3,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    4
+   ],
+   [
+    0,
+    1,
+    1,
+    0,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "spikes_per_sample": [
+   773.0999755859375,
+   2300.449951171875,
+   3031.89990234375
+  ],
+  "synops_per_sample": 211866.6875
+ }
+}

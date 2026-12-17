@@ -1,0 +1,293 @@
+{
+ "scenario": "S6",
+ "model": "snn",
+ "filter": "iir",
+ "tag": "rot",
+ "test": {
+  "float": {
+   "accuracy": 0.745,
+   "macro_f1": 0.7414305437497439,
+   "per_class": {
+    "circle": {
+     "precision": 0.974025974025974,
+     "recall": 0.9375,
+     "support": 80
+    },
+    "square": {
+     "precision": 0.5955056179775281,
+     "recall": 0.6625,
+     "support": 80
+    },
+    "triangle": {
+     "precision": 0.6964285714285714,
+     "recall": 0.4875,
+     "support": 80
+    },
+    "stroke": {
+     "precision": 0.7052631578947368,
+     "recall": 0.8375,
+     "support": 80
+    },
+    "idle": {
+     "precision": 0.7710843373493976,
+     "recall": 0.8,
+     "support": 80
+    }
+   },
+   "confusion": [
+    [
+     75,
+     0,
+     0,
+     4,
+     1
+    ],
+    [
+     0,
+     53,
+     17,
+     5,
+     5
+    ],
+    [
+     1,
+     29,
+     39,
+     10,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     67,
+     12
+    ],
+    [
+     1,
+     6,
+     0,
+     9,
+     64
+    ]
+   ]
+  },
+  "fixed": {
+   "accuracy": 0.74,
+   "macro_f1": 0.7358763769892824,
+   "per_class": {
+    "circle": {
+     "precision": 0.9615384615384616,
+     "recall": 0.9375,
+     "support": 80
+    },
+    "square": {
+     "precision": 0.5955056179775281,
+     "recall": 0.6625,
+     "support": 80
+    },
+    "triangle": {
+     "precision": 0.6785714285714286,
+     "recall": 0.475,
+     "support": 80
+    },
+    "stroke": {
+     "precision": 0.6979166666666666,
+     "recall": 0.8375,
+     "support": 80
+    },
+    "idle": {
+     "precision": 0.7777777777777778,
+     "recall": 0.7875,
+     "support": 80
+    }
+   },
+   "confusion": [
+    [
+     75,
+     0,
+     0,
+     4,
+     1
+    ],
+    [
+     0,
+     53,
+     18,
+     5,
+     4
+    ],
+    [
+     2,
+     29,
+     38,
+     10,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     67,
+     12
+    ],
+    [
+     1,
+     6,
+     0,
+     10,
+     63
+    ]
+   ]
+  },
+  "fixed_vs_float_agreement": 0.99,
+  "n": 400,
+  "spikes_per_window": {
+   "input": 506.3425,
+   "hidden1": 1864.88,
+   "hidden2": 2422.33,
+   "total": 4793.5525,
+   "total_std": 1566.9648838578835
+  }
+ },
+ "free": {
+  "float": {
+   "accuracy": 0.375,
+   "macro_f1": 0.3533119658119658,
+   "per_class": {
+    "circle": {
+     "precision": 0.5833333333333334,
+     "recall": 0.35,
+     "support": 20
+    },
+    "square": {
+     "precision": 0.42857142857142855,
+     "recall": 0.6,
+     "support": 20
+    },
+    "triangle": {
+     "precision": 0.8333333333333334,
+     "recall": 0.25,
+     "support": 20
+    },
+    "stroke": {
+     "precision": 0.8571428571428571,
+     "recall": 0.3,
+     "support": 20
+    },
+    "idle": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion": [
+    [
+     7,
+     10,
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     12,
+     1,
+     0,
+     5
+    ],
+    [
+     3,
+     5,
+     5,
+     0,
+     7
+    ],
+    [
+     0,
+     1,
+     0,
+     6,
+     13
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "fixed": {
+   "accuracy": 0.3875,
+   "macro_f1": 0.3644230769230769,
+   "per_class": {
+    "circle": {
+     "precision": 0.5833333333333334,
+     "recall": 0.35,
+     "support": 20
+    },
+    "square": {
+     "precision": 0.42857142857142855,
+     "recall": 0.6,
+     "support": 20
+    },
+    "triangle": {
+     "precision": 0.8333333333333334,
+     "recall": 0.25,
+     "support": 20
+    },
+    "stroke": {
+     "precision": 0.875,
+     "recall": 0.35,
+     "support": 20
+    },
+    "idle": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion": [
+    [
+     7,
+     10,
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     12,
+     1,
+     0,
+     5
+    ],
+    [
+     3,
+     5,
+     5,
+     0,
+     7
+    ],
+    [
+     0,
+     1,
+     0,
+     7,
+     12
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "fixed_vs_float_agreement": 0.9875,
+  "n": 80
+ }
+}

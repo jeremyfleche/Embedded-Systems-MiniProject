@@ -1,0 +1,206 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x8FB0DC1778CCD469",
+      "device": "xc7z020clg400-1",
+      "gen_directory": "../../../../project_imu_spi_uart.gen/sources_1/bd/design_2",
+      "name": "design_2",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2026.1"
+    },
+    "design_tree": {
+      "clk_divider_UART_0": "",
+      "tx_mod_0": "",
+      "rx_mod_0": ""
+    },
+    "ports": {
+      "clk": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_RESET": {
+            "value": "rst"
+          },
+          "PHASE": {
+            "value": "0.000"
+          }
+        }
+      },
+      "rst": {
+        "type": "rst",
+        "direction": "I"
+      },
+      "sin": {
+        "direction": "I"
+      },
+      "sout": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "clk_divider_UART_0": {
+        "vlnv": "xilinx.com:module_ref:clk_divider_UART:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_2_clk_divider_UART_0_0",
+        "xci_path": "ip\\design_2_clk_divider_UART_0_0\\design_2_clk_divider_UART_0_0.xci",
+        "inst_hier_path": "clk_divider_UART_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "clk_divider_UART",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "rst",
+                "value_src": "constant"
+              }
+            }
+          },
+          "rst": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "clk_div": {
+            "direction": "O"
+          }
+        }
+      },
+      "tx_mod_0": {
+        "vlnv": "xilinx.com:module_ref:tx_mod:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_2_tx_mod_0_0",
+        "xci_path": "ip\\design_2_tx_mod_0_0\\design_2_tx_mod_0_0.xci",
+        "inst_hier_path": "tx_mod_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "tx_mod",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clkfast": {
+            "direction": "I"
+          },
+          "data_in": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "rst": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "shift_load": {
+            "direction": "I"
+          },
+          "sout": {
+            "direction": "O"
+          },
+          "xmitmt": {
+            "direction": "O"
+          }
+        }
+      },
+      "rx_mod_0": {
+        "vlnv": "xilinx.com:module_ref:rx_mod:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_2_rx_mod_0_0",
+        "xci_path": "ip\\design_2_rx_mod_0_0\\design_2_rx_mod_0_0.xci",
+        "inst_hier_path": "rx_mod_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "rx_mod",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "rst",
+                "value_src": "constant"
+              }
+            }
+          },
+          "rst": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "sin": {
+            "direction": "I"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "intr": {
+            "type": "intr",
+            "direction": "O",
+            "parameters": {
+              "SENSITIVITY": {
+                "value": "LEVEL_HIGH",
+                "value_src": "constant"
+              }
+            }
+          }
+        }
+      }
+    },
+    "nets": {
+      "CTRL_0_data1": {
+        "ports": [
+          "rx_mod_0/data_out",
+          "tx_mod_0/data_in"
+        ]
+      },
+      "CTRL_0_data_ready": {
+        "ports": [
+          "rx_mod_0/intr",
+          "tx_mod_0/shift_load"
+        ]
+      },
+      "clk_1": {
+        "ports": [
+          "clk",
+          "clk_divider_UART_0/clk"
+        ]
+      },
+      "clk_divider_UART_0_clk_div": {
+        "ports": [
+          "clk_divider_UART_0/clk_div",
+          "rx_mod_0/clk",
+          "tx_mod_0/clkfast"
+        ]
+      },
+      "rst_0_1": {
+        "ports": [
+          "rst",
+          "rx_mod_0/rst",
+          "tx_mod_0/rst",
+          "clk_divider_UART_0/rst"
+        ]
+      },
+      "sin_0_1": {
+        "ports": [
+          "sin",
+          "rx_mod_0/sin"
+        ]
+      },
+      "tx_mod_0_sout": {
+        "ports": [
+          "tx_mod_0/sout",
+          "sout"
+        ]
+      }
+    }
+  }
+}

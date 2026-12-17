@@ -1,0 +1,70 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.35908",
+   "Default View_TopLeft":"1160,377",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 8 -x 2370 -y 60 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 8 -x 2370 -y 90 -defaultsOSRD
+preplace port port-id_CS -pg 1 -lvl 8 -x 2370 -y 860 -defaultsOSRD
+preplace port port-id_MISO -pg 1 -lvl 0 -x -50 -y 910 -defaultsOSRD
+preplace port port-id_MOSI -pg 1 -lvl 8 -x 2370 -y 920 -defaultsOSRD
+preplace port port-id_SCLK -pg 1 -lvl 8 -x 2370 -y 890 -defaultsOSRD
+preplace port port-id_capture -pg 1 -lvl 0 -x -50 -y 610 -defaultsOSRD
+preplace port port-id_clk -pg 1 -lvl 0 -x -50 -y 470 -defaultsOSRD
+preplace port port-id_en -pg 1 -lvl 0 -x -50 -y 870 -defaultsOSRD
+preplace port port-id_rst -pg 1 -lvl 0 -x -50 -y 500 -defaultsOSRD
+preplace inst Addr_Counter_0 -pg 1 -lvl 2 -x 360 -y 500 -defaultsOSRD
+preplace inst Addr_ctrl_0 -pg 1 -lvl 4 -x 1060 -y 700 -defaultsOSRD
+preplace inst BRAM_IMU_con2_0 -pg 1 -lvl 6 -x 1910 -y 560 -defaultsOSRD
+preplace inst IMU_CTRL -pg 1 -lvl 5 -x 1480 -y 910 -defaultsOSRD
+preplace inst IMU_LH_combine_0 -pg 1 -lvl 4 -x 1060 -y 470 -defaultsOSRD
+preplace inst IMU_new_data_gate_0 -pg 1 -lvl 3 -x 690 -y 500 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 5 -x 1480 -y 330 -defaultsOSRD
+preplace inst axi_bram_ctrl_0_bram -pg 1 -lvl 7 -x 2230 -y 390 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 5 -x 1480 -y 190 -defaultsOSRD
+preplace inst clk_divider -pg 1 -lvl 1 -x 110 -y 480 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 3 -x 690 -y 330 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 3 -x 690 -y 110 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 4 -x 1060 -y 160 -defaultsOSRD
+preplace inst fir_compiler_0 -pg 1 -lvl 5 -x 1480 -y 540 -defaultsOSRD
+preplace netloc Addr_Counter_0_addr 1 2 4 470 620 920 620 1270J 630 1750
+preplace netloc Addr_ctrl_0_dout 1 4 1 1220 700n
+preplace netloc BRAM_IMU_con2_0_bram_addr 1 6 1 2080 370n
+preplace netloc BRAM_IMU_con2_0_bram_dout 1 6 1 2090 410n
+preplace netloc BRAM_IMU_con2_0_bram_en 1 6 1 2100 430n
+preplace netloc BRAM_IMU_con2_0_bram_we 1 6 1 2110 450n
+preplace netloc BRAM_IMU_con2_0_frame_complete 1 5 2 N 200 2070
+preplace netloc CTRL_0_CS 1 5 3 NJ 910 2070 860 NJ
+preplace netloc CTRL_0_MOSI 1 5 3 NJ 950 2110 920 NJ
+preplace netloc CTRL_0_SCLK 1 5 3 NJ 930 2090 890 NJ
+preplace netloc IMU_CTRL_data1 1 2 4 480 -10 NJ -10 NJ -10 1680
+preplace netloc IMU_CTRL_data_ready 1 2 4 500 630 NJ 630 1210J 670 1670
+preplace netloc IMU_LH_combine_0_data_dout 1 4 1 1260 460n
+preplace netloc IMU_LH_combine_0_data_finished 1 4 1 1240 480n
+preplace netloc IMU_new_data_gate_0_data_out 1 3 1 N 480
+preplace netloc IMU_new_data_gate_0_new_data 1 3 1 N 500
+preplace netloc IMU_new_data_gate_0_plus_count 1 1 3 260 590 NJ 590 880
+preplace netloc MISO_0_1 1 0 5 NJ 910 NJ 910 NJ 910 NJ 910 1200J
+preplace netloc capture_1 1 0 6 NJ 610 NJ 610 NJ 610 NJ 610 1280J 640 1740
+preplace netloc clk_1 1 0 1 NJ 470
+preplace netloc clk_divider_0_clk_div 1 1 6 250 420 470 230 890 570 1290 660 1720 390 N
+preplace netloc en_0_1 1 0 5 NJ 870 NJ 870 NJ 870 NJ 870 1210J
+preplace netloc fir_compiler_0_m_axis_data_tdata 1 5 1 1750 540n
+preplace netloc fir_compiler_0_m_axis_data_tvalid 1 5 1 1690 560n
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 3 2 900 70 1270
+preplace netloc processing_system7_0_FCLK_CLK0 1 2 3 500 0 910 50 1290
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 2 2 490 220 880
+preplace netloc rst_0_1 1 0 6 20 550 250 600 NJ 600 920 600 1260 650 1730
+preplace netloc axi_bram_ctrl_0_BRAM_PORTA 1 5 2 N 330 N
+preplace netloc processing_system7_0_DDR 1 3 5 NJ 60 NJ 60 NJ 60 N 60 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 3 5 NJ 80 NJ 80 NJ 80 2070 90 NJ
+preplace netloc processing_system7_0_M_AXI_GP0 1 3 1 920 120n
+preplace netloc smartconnect_0_M00_AXI 1 4 1 1280 150n
+preplace netloc smartconnect_0_M01_AXI 1 4 1 N 170
+levelinfo -pg 1 -50 110 360 690 1060 1480 1910 2230 2370
+pagesize -pg 1 -db -bbox -sgen -150 -20 2480 1010
+"
+}
+0

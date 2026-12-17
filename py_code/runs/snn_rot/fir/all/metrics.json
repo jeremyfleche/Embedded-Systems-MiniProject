@@ -1,0 +1,159 @@
+{
+ "filter": "fir",
+ "theta": 0.2,
+ "best_epoch": 65,
+ "val_loss": 0.3580540716648102,
+ "n_params": 5317,
+ "n_train": 200,
+ "n_val": 200,
+ "time_steps": 312,
+ "train_time_s": 108.8,
+ "val": {
+  "accuracy": 0.89,
+  "macro_f1": 0.8895167386375554,
+  "per_class": {
+   "circle": {
+    "precision": 0.9523809523809523,
+    "recall": 1.0,
+    "support": 40
+   },
+   "square": {
+    "precision": 0.8823529411764706,
+    "recall": 0.75,
+    "support": 40
+   },
+   "triangle": {
+    "precision": 0.782608695652174,
+    "recall": 0.9,
+    "support": 40
+   },
+   "stroke": {
+    "precision": 0.972972972972973,
+    "recall": 0.9,
+    "support": 40
+   },
+   "idle": {
+    "precision": 0.8780487804878049,
+    "recall": 0.9,
+    "support": 40
+   }
+  },
+  "confusion": [
+   [
+    40,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    30,
+    9,
+    0,
+    1
+   ],
+   [
+    1,
+    3,
+    36,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    36,
+    4
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    36
+   ]
+  ],
+  "spikes_per_sample": [
+   519.5900268554688,
+   1823.6600341796875,
+   2358.760009765625
+  ],
+  "synops_per_sample": 161761.796875
+ },
+ "free": {
+  "accuracy": 0.35,
+  "macro_f1": 0.3440860215053763,
+  "per_class": {
+   "circle": {
+    "precision": 0.5454545454545454,
+    "recall": 0.3,
+    "support": 20
+   },
+   "square": {
+    "precision": 0.44,
+    "recall": 0.55,
+    "support": 20
+   },
+   "triangle": {
+    "precision": 0.8571428571428571,
+    "recall": 0.3,
+    "support": 20
+   },
+   "stroke": {
+    "precision": 1.0,
+    "recall": 0.25,
+    "support": 20
+   },
+   "idle": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": 0
+   }
+  },
+  "confusion": [
+   [
+    6,
+    11,
+    1,
+    0,
+    2
+   ],
+   [
+    2,
+    11,
+    0,
+    0,
+    7
+   ],
+   [
+    3,
+    3,
+    6,
+    0,
+    8
+   ],
+   [
+    0,
+    0,
+    0,
+    5,
+    15
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "spikes_per_sample": [
+   624.3624877929688,
+   2059.71240234375,
+   2717.425048828125
+  ],
+  "synops_per_sample": 185367.921875
+ }
+}

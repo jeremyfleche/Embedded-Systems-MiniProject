@@ -1,0 +1,213 @@
+{
+ "filter": "iir",
+ "best_epoch": 65,
+ "val_loss": 0.3591044247150421,
+ "n_params": 3661,
+ "n_train": 150,
+ "n_val": 150,
+ "train_time_s": 6.3,
+ "val": {
+  "accuracy": 0.9133333333333333,
+  "macro_f1": 0.9125614500538021,
+  "per_class": {
+   "circle": {
+    "precision": 0.967741935483871,
+    "recall": 1.0,
+    "support": 30
+   },
+   "square": {
+    "precision": 0.8387096774193549,
+    "recall": 0.8666666666666667,
+    "support": 30
+   },
+   "triangle": {
+    "precision": 0.90625,
+    "recall": 0.9666666666666667,
+    "support": 30
+   },
+   "stroke": {
+    "precision": 0.9655172413793104,
+    "recall": 0.9333333333333333,
+    "support": 30
+   },
+   "idle": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8,
+    "support": 30
+   }
+  },
+  "confusion": [
+   [
+    30,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    26,
+    3,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    29,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    28,
+    2
+   ],
+   [
+    1,
+    4,
+    0,
+    1,
+    24
+   ]
+  ]
+ },
+ "test": {
+  "accuracy": 0.95,
+  "macro_f1": 0.9492063492063492,
+  "per_class": {
+   "circle": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "support": 20
+   },
+   "square": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "support": 20
+   },
+   "triangle": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "support": 20
+   },
+   "stroke": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "support": 20
+   },
+   "idle": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "support": 20
+   }
+  },
+  "confusion": [
+   [
+    20,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    15,
+    5,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    20,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    20,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    20
+   ]
+  ]
+ },
+ "free": {
+  "accuracy": 0.45,
+  "macro_f1": 0.34444444444444444,
+  "per_class": {
+   "circle": {
+    "precision": 1.0,
+    "recall": 0.2,
+    "support": 5
+   },
+   "square": {
+    "precision": 0.38461538461538464,
+    "recall": 1.0,
+    "support": 5
+   },
+   "triangle": {
+    "precision": 0.6666666666666666,
+    "recall": 0.4,
+    "support": 5
+   },
+   "stroke": {
+    "precision": 1.0,
+    "recall": 0.2,
+    "support": 5
+   },
+   "idle": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": 0
+   }
+  },
+  "confusion": [
+   [
+    1,
+    2,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    5,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    1,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ }
+}
